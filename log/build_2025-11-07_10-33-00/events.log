@@ -1,0 +1,32 @@
+[0.000000] (-) TimerEvent: {}
+[0.000223] (my_robot_controller) JobQueued: {'identifier': 'my_robot_controller', 'dependencies': OrderedDict()}
+[0.000883] (my_robot_controller) JobStarted: {'identifier': 'my_robot_controller'}
+[0.099887] (-) TimerEvent: {}
+[0.200089] (-) TimerEvent: {}
+[0.300348] (-) TimerEvent: {}
+[0.400550] (-) TimerEvent: {}
+[0.484963] (my_robot_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/ubuntu/ros2_ws/build/my_robot_controller/build', '--no-deps', 'symlink_data'], 'cwd': '/home/ubuntu/ros2_ws/build/my_robot_controller', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LANGUAGE': 'en_US:en', 'USER': 'ubuntu', 'LC_TIME': 'vi_VN', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'JRE_HOME': '/usr/local/java/jdk1.7.0_80', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'vi_VN', 'MANAGERPID': '5023', 'SYSTEMD_EXEC_PID': '5214', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1003/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35019', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ubuntu/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', 'JOURNAL_STREAM': '8:21974', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ubuntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ubuntu/.dotnet/tools:/usr/local/java/jdk1.7.0_80/bin:/usr/local/java/jdk1.7.0_80/bin', 'SESSION_MANAGER': 'local/phuonghuu:@/tmp/.ICE-unix/5189,unix/phuonghuu:/tmp/.ICE-unix/5189', 'INVOCATION_ID': 'f50a01fe93c84ceca45c61cf53c499e7', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'vi_VN', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1003', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'vi_VN', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1003/.mutter-Xwaylandauth.Z35HF3', 'LS_COLORS': 'di=34:fi=0:ex=33', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1003/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ubuntu/ros2_ws/install/my_robot_controller:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'vi_VN', 'TERMINATOR_UUID': 'urn:uuid:04527a8f-dc30-41bb-a154-15368b029f25', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LC_MEASUREMENT': 'vi_VN', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'vi_VN', 'QT_IM_MODULE': 'ibus', 'JAVA_HOME': '/usr/local/java/jdk1.7.0_80', 'PWD': '/home/ubuntu/ros2_ws/build/my_robot_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/home/ubuntu/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/ubuntu/ros2_ws/build/my_robot_controller:/home/ubuntu/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'vi_VN', 'LC_PAPER': 'vi_VN', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.500632] (-) TimerEvent: {}
+[0.600841] (-) TimerEvent: {}
+[0.692530] (my_robot_controller) StdoutLine: {'line': b'running develop\n'}
+[0.700953] (-) TimerEvent: {}
+[0.801199] (-) TimerEvent: {}
+[0.834155] (my_robot_controller) StdoutLine: {'line': b'running egg_info\n'}
+[0.834342] (my_robot_controller) StdoutLine: {'line': b'writing my_robot_controller.egg-info/PKG-INFO\n'}
+[0.834559] (my_robot_controller) StdoutLine: {'line': b'writing dependency_links to my_robot_controller.egg-info/dependency_links.txt\n'}
+[0.834676] (my_robot_controller) StdoutLine: {'line': b'writing entry points to my_robot_controller.egg-info/entry_points.txt\n'}
+[0.834765] (my_robot_controller) StdoutLine: {'line': b'writing requirements to my_robot_controller.egg-info/requires.txt\n'}
+[0.834853] (my_robot_controller) StdoutLine: {'line': b'writing top-level names to my_robot_controller.egg-info/top_level.txt\n'}
+[0.836279] (my_robot_controller) StdoutLine: {'line': b"reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'\n"}
+[0.836978] (my_robot_controller) StdoutLine: {'line': b"writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'\n"}
+[0.838009] (my_robot_controller) StdoutLine: {'line': b'running build_ext\n'}
+[0.838170] (my_robot_controller) StdoutLine: {'line': b'Creating /home/ubuntu/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages/my-robot-controller.egg-link (link to .)\n'}
+[0.838824] (my_robot_controller) StdoutLine: {'line': b'Installing draw_circle script to /home/ubuntu/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[0.839022] (my_robot_controller) StdoutLine: {'line': b'Installing pose_subscriber script to /home/ubuntu/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[0.839180] (my_robot_controller) StdoutLine: {'line': b'Installing test_node script to /home/ubuntu/ros2_ws/install/my_robot_controller/lib/my_robot_controller\n'}
+[0.839270] (my_robot_controller) StdoutLine: {'line': b'\n'}
+[0.839334] (my_robot_controller) StdoutLine: {'line': b'Installed /home/ubuntu/ros2_ws/build/my_robot_controller\n'}
+[0.839413] (my_robot_controller) StdoutLine: {'line': b'running symlink_data\n'}
+[0.862562] (my_robot_controller) CommandEnded: {'returncode': 0}
+[0.871692] (my_robot_controller) JobEnded: {'identifier': 'my_robot_controller', 'rc': 0}
+[0.872154] (-) EventReactorShutdown: {}
